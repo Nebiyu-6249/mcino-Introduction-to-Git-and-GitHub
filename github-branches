@@ -1,6 +1,8 @@
-$ git branch -a
-  bug-fix-typo
-* main
-  remotes/origin/HEAD -> origin/main
-  remotes/origin/bug-fix-typo
-  remotes/origin/main
+$ git branch -a -vv
+  bug-fix-revert                8755ebb [origin/bug-fix-revert] Add marker commit on bug-fix-revert branch
+  bug-fix-typo                  72c0ba3 [origin/bug-fix-typo] Fix typo: missing colon after Output in README
+* main                          a11cc2c [origin/main] Update merge output to show README.md typo fix
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert 8755ebb Add marker commit on bug-fix-revert branch
+  remotes/origin/bug-fix-typo   72c0ba3 Fix typo: missing colon after Output in README
+  remotes/origin/main           a11cc2c Update merge output to show README.md typo fix
